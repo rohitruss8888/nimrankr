@@ -2,7 +2,7 @@ Package: nimrankr
 Title: Zero-Python Neural Reranking and RAG Pipelines via NVIDIA NIM
 Version: 0.0.0.9000
 Authors@R: 
-    person("Rohit Wankhede","wankrohit04@gmail.com"", role = c("aut", "cre"))
+    person("Rohit", "Wankhede","wankrohit04@gmail.com", role = c("aut", "cre"))
 Description: Provides a standalone, zero-Python R interface to NVIDIA NIM
     reranking and chat completion endpoints using 'httr2'. Supports neural
     passage reranking ('nim_rerank()'), LLM chat completions ('nim_chat()'),
