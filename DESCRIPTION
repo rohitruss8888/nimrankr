@@ -1,0 +1,18 @@
+Package: nimrankr
+Title: Zero-Python Neural Reranking and RAG Pipelines via NVIDIA NIM
+Version: 0.0.0.9000
+Authors@R: 
+    person("Rohit Wankhede","wankrohit04@gmail.com"", role = c("aut", "cre"))
+Description: Provides a standalone, zero-Python R interface to NVIDIA NIM
+    reranking and chat completion endpoints using 'httr2'. Supports neural
+    passage reranking ('nim_rerank()'), LLM chat completions ('nim_chat()'),
+    and grounded Retrieval-Augmented Generation ('nim_rag()').
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    httr2
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
